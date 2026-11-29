@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **PYTHON,HTML,JAVA**
 
-- 📫 How to reach me **Yashdeepmann25@gmail.com**
+- 📫 How to reach me **sidharthchahar8@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
